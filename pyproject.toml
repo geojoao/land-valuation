@@ -1,0 +1,16 @@
+[project]
+name = "land-valuation"
+version = "0.1.0"
+description = "Modelo de precificação de imóveis rurais via Ecological Inference"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "scikit-learn>=1.4",
+    "torch>=2.2",
+    "pyarrow>=15.0",
+    "ipykernel>=6.29",
+    "jupyter>=1.0",
+]

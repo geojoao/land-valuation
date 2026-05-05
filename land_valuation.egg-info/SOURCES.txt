@@ -1,0 +1,8 @@
+README.md
+analisys.py
+pyproject.toml
+land_valuation.egg-info/PKG-INFO
+land_valuation.egg-info/SOURCES.txt
+land_valuation.egg-info/dependency_links.txt
+land_valuation.egg-info/requires.txt
+land_valuation.egg-info/top_level.txt
