@@ -1,0 +1,6 @@
+requests>=2.31
+pandas>=2.0
+geopandas>=0.14
+shapely>=2.0
+fiona>=1.9
+tqdm>=4.66
